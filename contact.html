@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — Leander MacVane, APA</title>
+<meta name="description" content="Schedule a consultation with Leander MacVane, APA. Direct phone, email, and LinkedIn contact. Atlanta, Georgia." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ========== NAV ========== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">Leander MacVane<span class="brand-credential">APA</span></a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="#schedule" class="nav-cta">Schedule a Consultation</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ========== PAGE HERO ========== -->
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow light">Contact</span>
+    <h1>Begin the conversation.</h1>
+    <p>Whether you're exploring a new plan, reviewing an existing one, or facing a specific question that needs a senior set of eyes — the first call is where it starts.</p>
+  </div>
+</section>
+
+<!-- ========== CONTACT GRID ========== -->
+<section id="schedule">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- ========== LEFT: CONTACT INFO ========== -->
+      <div class="contact-info">
+        <span class="eyebrow">Get in Touch</span>
+        <h2 style="margin-bottom:18px;">Direct, responsive, and on your timeline.</h2>
+        <p style="color:var(--text-muted);margin-bottom:36px;">Choose whichever channel works best — every message comes to me directly, and I aim to respond within one business day.</p>
+
+        <div class="ci-block">
+          <div class="ci-label">Phone</div>
+          <div class="ci-value"><a href="tel:7704105022">(770) 410-5022</a></div>
+          <div class="ci-sub">Apex Pension Strategies main line</div>
+        </div>
+
+        <div class="ci-block">
+          <div class="ci-label">Email</div>
+          <div class="ci-value"><a href="mailto:lmacvane@apexpension.com">lmacvane@apexpension.com</a></div>
+          <div class="ci-sub">For new inquiries and existing client matters</div>
+        </div>
+
+        <div class="ci-block">
+          <div class="ci-label">LinkedIn</div>
+          <div class="ci-value"><a href="https://www.linkedin.com/in/leander-macvane-apa-18481620" target="_blank" rel="noopener">Connect with Leander</a></div>
+          <div class="ci-sub">Professional updates and industry commentary</div>
+        </div>
+
+        <div class="ci-block">
+          <div class="ci-label">Office</div>
+          <div class="ci-value">Atlanta, Georgia</div>
+          <div class="ci-sub">Apex Pension Strategies, Inc. · P.O. Box 88208, Atlanta, GA 30356</div>
+        </div>
+
+        <div class="ci-block">
+          <div class="ci-label">Schedule</div>
+          <div class="ci-value"><a href="#" onclick="alert('Please replace this link with your Calendly or scheduling URL.');return false;">Book a 30-minute consultation &rarr;</a></div>
+          <div class="ci-sub">No charge, no obligation — bring your questions</div>
+        </div>
+      </div>
+
+      <!-- ========== RIGHT: FORM ========== -->
+      <form class="contact-form" action="mailto:lmacvane@apexpension.com" method="post" enctype="text/plain">
+        <h3 style="margin-bottom:8px;">Send a message</h3>
+        <p style="color:var(--text-muted);margin-bottom:32px;font-size:0.96rem;">Use the form below to share what's on your mind. Anything you include here goes directly to Leander.</p>
+
+        <div class="row">
+          <div class="field">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" name="firstName" required />
+          </div>
+          <div class="field">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" name="lastName" required />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="field">
+            <label for="phone">Phone (optional)</label>
+            <input type="tel" id="phone" name="phone" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="company" />
+        </div>
+
+        <div class="field">
+          <label for="topic">What's this about?</label>
+          <select id="topic" name="topic">
+            <option value="">Select a topic…</option>
+            <option value="new-plan">Setting up a new retirement plan</option>
+            <option value="redesign">Reviewing or redesigning an existing plan</option>
+            <option value="compliance">Compliance question or testing concern</option>
+            <option value="administration">Switching plan administrators</option>
+            <option value="consulting">ERISA consulting / strategic question</option>
+            <option value="other">Something else</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="A few sentences about what's prompting the conversation. The more context, the more useful the first call will be."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-notice">By submitting, you agree to be contacted regarding your inquiry. Your information is never shared.</p>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== TRUST / REASSURANCE BAND ========== -->
+<section class="cream tight">
+  <div class="container">
+    <div class="values">
+      <div class="value-item">
+        <span class="num">— Discreet</span>
+        <h3>Confidential conversations</h3>
+        <p>Initial calls are confidential. We can talk through specifics — even sensitive ones — without commitment, written engagement, or shared documents.</p>
+      </div>
+      <div class="value-item">
+        <span class="num">— Direct</span>
+        <h3>You'll work with me</h3>
+        <p>No handoffs, no client managers in front of the technical work. You reach me; I respond personally, usually the same day.</p>
+      </div>
+      <div class="value-item">
+        <span class="num">— Practical</span>
+        <h3>Clear next steps</h3>
+        <p>Every conversation ends with a tangible takeaway — even if that takeaway is "no engagement needed." Your time is respected.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="brand" style="font-size:1.6rem;">Leander MacVane<span class="brand-credential">APA</span></div>
+      <p style="margin-top:18px;max-width:340px;">Retirement plan consultant and business development leader at Apex Pension Strategies. Serving employers across the United States from Atlanta, Georgia.</p>
+    </div>
+    <div>
+      <h5>Navigate</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Capabilities</h5>
+      <ul>
+        <li><a href="services.html#design">Plan Design</a></li>
+        <li><a href="services.html#compliance">Compliance</a></li>
+        <li><a href="services.html#administration">Administration</a></li>
+        <li><a href="services.html#consulting">ERISA Consulting</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:7704105022">(770) 410-5022</a></li>
+        <li><a href="mailto:lmacvane@apexpension.com">lmacvane@apexpension.com</a></li>
+        <li><a href="https://www.linkedin.com/in/leander-macvane-apa-18481620" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li>Atlanta, GA</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>&copy; 2026 Leander MacVane, APA. All rights reserved.</div>
+    <div>Affiliated with Apex Pension Strategies, Inc.</div>
+  </div>
+</footer>
+
+</body>
+</html>
